@@ -1,0 +1,15 @@
+### Analyze customer reviews
+POST http://localhost:3000/reviews/analyze
+Content-Type: application/json
+
+{
+  "businessName": "Kopi Senja",
+  "businessType": "Coffee Shop",
+  "reviews": [
+    "Kopinya enak, tapi tempatnya agak panas.",
+    "Pelayanan ramah, cuma antreannya lama.",
+    "Harga oke, rasa mantap, tapi parkiran sempit.",
+    "Tempatnya cozy, tapi kalau weekend terlalu penuh."
+  ],
+  "analysisGoal": "Improve customer experience"
+}

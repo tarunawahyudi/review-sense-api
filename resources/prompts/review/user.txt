@@ -1,0 +1,33 @@
+Analyze the following customer reviews.
+
+Business Name:
+{{businessName}}
+
+Business Type:
+{{businessType}}
+
+Analysis Goal:
+{{analysisGoal}}
+
+Customer Reviews:
+{{reviews}}
+
+Return the result using this exact JSON structure:
+
+{
+  "overallSentiment": "string",
+  "summary": "string",
+  "topStrengths": ["string"],
+  "topComplaints": ["string"],
+  "recommendedActions": ["string"],
+  "priorityAction": "string"
+}
+
+Rules:
+- Use Indonesian language for all text values.
+- Make the summary concise and practical.
+- topStrengths should contain 3 to 5 items.
+- topComplaints should contain 3 to 5 items.
+- recommendedActions should contain 3 to 5 items.
+- priorityAction should be one clear action sentence.
+- Return valid JSON only.

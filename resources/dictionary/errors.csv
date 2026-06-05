@@ -1,0 +1,15 @@
+code,module,message,logLevel,httpStatus
+AUTH-001,AUTH,Invalid credentials,warn,401
+AUTH-002,AUTH,Token expired,warn,401
+AUTH-003,AUTH,Invalid token,warn,401
+AUTH-004,AUTH,Authorization token is required,warn,401
+USER-001,USER,Email already exists,warn,400
+USER-002,USER,User not found,warn,404
+REVIEW-001,REVIEW,Business name is required,warn,400
+REVIEW-002,REVIEW,Business type is required,warn,400
+REVIEW-003,REVIEW,Reviews must not be empty,warn,400
+REVIEW-004,REVIEW,Reviews exceed maximum allowed limit,warn,400
+REVIEW-005,REVIEW,Failed to analyze reviews using AI provider,error,500
+REVIEW-006,REVIEW,AI response format is invalid,error,500
+REVIEW-007,REVIEW,OpenRouter API key is not configured,error,500
+DB-001,DB,Database connection lost,error,500
